@@ -1,0 +1,116 @@
+.page {
+    padding: 32px;
+    font-family: system-ui, sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  h1 {
+    margin: 0;
+    font-size: 26px;
+  }
+  
+  .btn-primary {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  
+  .btn-primary:hover {
+    background: #4338ca;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  thead {
+    background: #f1f5f9;
+  }
+  
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    font-size: 14px;
+  }
+  
+  th {
+    font-weight: 600;
+    color: #334155;
+  }
+  
+  tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+    transition: background 0.15s;
+  }
+  
+  tbody tr:hover {
+    background: #f9fafb;
+  }
+  
+  .badge {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+  
+  .incidente { background: #fee2e2; color: #b91c1c; }
+  .requerimiento { background: #e0f2fe; color: #0369a1; }
+  .consulta { background: #dcfce7; color: #166534; }
+  
+  .priority {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 26px;
+    font-weight: 600;
+    font-size: 13px;
+    color: white;
+  }
+  
+  .p1 { background: #16a34a; }
+  .p2 { background: #22c55e; }
+  .p3 { background: #eab308; }
+  .p4 { background: #f97316; }
+  .p5 { background: #dc2626; }
+  
+  .desc {
+    max-width: 360px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .empty {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    color: #64748b;
+  }
+  

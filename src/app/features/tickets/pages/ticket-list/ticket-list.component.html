@@ -1,0 +1,50 @@
+<div class="page">
+
+    <div class="header">
+      <h1>Tickets</h1>
+      <button class="btn-primary" (click)="irANuevoTicket()">+ Nuevo Ticket</button>
+    </div>
+  
+    <div class="card" *ngIf="tickets.length > 0; else noTickets">
+  
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Tipo</th>
+            <th>Prioridad</th>
+            <th>Descripción</th>
+            <th>Usuario</th>
+          </tr>
+        </thead>
+  
+        <tbody>
+          <tr *ngFor="let ticket of tickets">
+            <td>{{ ticket.id }}</td>
+            <td>
+              <span class="badge" [ngClass]="ticket.tipo.toLowerCase()">
+                {{ ticket.tipo }}
+              </span>
+            </td>
+            <td>
+              <span class="priority" [ngClass]="'p' + ticket.prioridadManual">
+                {{ ticket.prioridadManual }}
+              </span>
+            </td>
+            <td class="desc">{{ ticket.descripcion }}</td>
+            <td>{{ ticket.usuario.nombre || 'N/A' }}</td>
+          </tr>
+        </tbody>
+  
+      </table>
+  
+    </div>
+  
+    <ng-template #noTickets>
+      <div class="empty">
+        <p>No hay tickets registrados</p>
+      </div>
+    </ng-template>
+  
+  </div>
+  
